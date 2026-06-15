@@ -1,0 +1,5 @@
+brainflow>=5.10
+numpy>=1.24
+# optional, only for the eyes window (--no-gui skips it). Uses the native
+# 'macosx' backend, NOT Tk (Tk's bundled framework breaks on some macOS builds).
+matplotlib>=3.5
